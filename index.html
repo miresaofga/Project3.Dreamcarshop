@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dream Car Shop</title>
+  <link rel="stylesheet" href="cstyle.css" />
+  <script src="https://kit.fontawesome.com/9da022104a.js" crossorigin="anonymous"></script>
+</head>
+
+
+<body>
+  
+  <header>
+   <!---<button id="toggleSidebar" class="sidebar-btn">☰</button>-->
+    
+  <div class="logo">
+    <span class="logo-icon">🚗</span>
+    <span class="logo-text">Dream Car Shop</span>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#cars">Cars</a></li>
+      <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+  </header>
+
+  <main>
+    <section id="hero">
+  <h1>Find Your Dream Car</h1>
+  <p>Best deals. Trusted sellers. Quality cars.</p>
+  <a href="#cars" class="hero-btn">Browse Cars</a>
+</section>
+
+  <h2>Welcome to Dream Car Shop</h2>
+  <p>Your one-stop destination for new and used cars. We offer a wide selection, transparent pricing, and excellent customer service.</p> 
+  <!---->
+  
+  <div id="sidebar" class="sidebar" style="display: none;">
+   
+    
+  </div>
+    <section id="cars" class="car-list">
+      <!-- Example car card -->
+      <div class="car-card">
+        <img src="sedan.jpg" alt="Red Sedan" />
+        <h2>2022 Red Sedan</h2>
+        <p>Price: $20,000</p>
+        <button class="inquire-btn">Inquire</button>
+      </div>
+      <div class="car-card">
+        <img src="./suv.jpg" alt="Blue SUV" />
+        <h2>2021 Blue SUV</h2>
+        <p>Price: $25,500</p>
+        <button class="inquire-btn">Inquire</button>
+      </div>
+      <div class="car-card">
+        <img src="blacktruck.jpg" width="Black Truck" />
+        <h2>2020 Black Truck</h2>
+        <p>Price: $30,000</p>
+        <button class="inquire-btn">Inquire</button>
+      </div>
+      <div class="car-card">
+        <img src="whiteconvertible.jpg" width="100" alt="White Convertible" />
+        <h2>2019 White Convertible</h2>
+        <p>Price: $28,000</p>
+        <button class="inquire-btn">Inquire</button>
+      </div>
+      <div class="car-card">
+        <img src="yellowcoupe.jpg" width="100" alt="Yellow Coupe" />
+        <h2>2018 Yellow Coupe</h2>
+        <p>Price: $22,000</p>
+        <button class="inquire-btn">Inquire</button>
+      </div>
+      <div class="car-card">
+        <img src="greenhatchback.jpg" width="100" alt="Green Hatchback" />
+        <h2>2017 Green Hatchback</h2>
+        <p>Price: $18,000</p>
+        <button class="inquire-btn">Inquire</button>
+
+      </div>
+      <!-- Add more car cards as needed -->
+    </section>
+
+    <section id="about">
+      <h2>About Us</h2>
+      <p>Dream Car Shop is your trusted partner for new and used cars. We offer a wide selection, transparent pricing, and excellent customer service.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <form id="contact-form">
+        <label for="name">Name:</label><br/>
+        <input type="text" id="name" name="name" required /><br/>
+        <label for="email">Email:</label><br/>
+        <input type="email" id="email" name="email" required /><br/>
+        <label for="message">Message:</label><br/>
+        <textarea id="message" name="message" rows="4" required></textarea><br/>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+
+
+  </main>
+  
+  <footer>
+    &copy; 2025 Dream Car Shop. All rights reserved.
+  </footer>
+  <script src="./index.js"></script>
+</body>
+</html>
+ 
+<script>
+document.getElementById('toggleSidebar').addEventListener('click', function() {
+  const sidebar = document.getElementById('sidebar');
+  sidebar.style.display = sidebar.style.display === 'none' ? 'block' : 'none';
+});
+document.getElementById('closeSidebar').addEventListener('click', function() {
+  const sidebar = document.getElementById('sidebar');
+  sidebar.style.display = 'none';
+});
+</script>
+
+<style>
+  
+body {
+  background: linear-gradient(120deg, #f6f5f1 0%, #e0e7ff 100%);
+  font-family: Arial, sans-serif;
+  margin: 10px;
+  padding: 0;
+  background-color: #f6f5f1fe;
+  text-align: center;
+}
+header {
+  background-color: hsla(24, 100%, 65%, 0.84);
+  color: rgba(86, 91, 86, 0);
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;  
+  justify-content: space-between;
+}
+.logo {
+  display: flex;
+  align-items: center;
+}
+.logo-icon {
+  font-size: 24px;
+  margin-right: 10px;
+  color: rgba(241, 241, 241, 0.742);
+  text-decoration: none;
+  font-weight: bold;
+  font-family: 'Arial', sans-serif;
+
+}
+.logo-text {
+  font-size: 20px;
+  font-weight: bold;
+  color: rgba(241, 241, 241, 0.742);   
+  text-decoration: none;          
+
+}
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+nav ul li {                   
+  margin: 0 15px;
+}
+nav ul li a {
+  color: rgb(245, 241, 241);  
+  text-decoration: none;
+  
+  font-weight: bold;
+}
+nav ul li a:hover {
+  text-decoration: underline;               
+}
+.hero {
+  background: url('hero-bg.jpg') no-repeat center center/cover;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+  position: relative;
+  z-index: 1;
+}
+.hero h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+.hero p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+.hero-btn {
+  background-color: #ff5722;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.hero-btn:hover {
+  background-color: #e64a19;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(30, 41, 59, 0.4);
+  z-index: 0;
+}
+.hero * {
+  position: relative;
+  z-index: 1;
+}
+.car-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 20px;
+}
+.car-card {
+  transition: transform 0.3s, box-shadow 0.3s;
+  background-color: rgb(224, 218, 50);
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 10px;
+  margin: 10px;
+  width: calc(33% - 40px);
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}   
+.car-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.18);
+}      
+.car-card img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.car-card h2 {
+  font-size: 20px;
+  margin: 10px 0;
+}
+.car-card p {
+  font-size: 16px;
+  margin: 10px 0;
+}
+.inquire-btn {
+  background-color: #35cd35;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.inquire-btn:hover {
+  background-color: #45a049;
+}
+#about, #contact {
+  padding: 20px;
+  background-color: rgb(248, 243, 243);
+  margin: 20px;
+  border-radius: 5px;
+}
+#about h2, #contact h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+#contact form {
+  display: flex;
+  flex-direction: column;
+  max-width: 100%;
+  margin: 0 auto;   
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+#contact form label {
+  margin-bottom: 5px;
+  font-weight: bold;  
+  color: #333;
+}
+#contact form input, #contact form textarea {
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+#contact form button {
+  background-color: #2196F3;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+#contact form button:hover {
+  background-color: #629edb;
+}
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+.close-btn {
+  background-color: #ff5722;
+  color: white;         
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.close-btn:hover {
+  background-color: #e64a19;
+}
+.sidebar-btn {
+  background-color: #268fe6;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+.sidebar-btn:hover {
+  background-color: #1976D2;
+}
+/* psuedo-element for h2 underline */
+h2::after {
+  content: "";
+  display: block;
+  margin: 8px auto 0 auto;
+  width: 40px;
+  height: 3px;
+  background: #ff5722;
+  border-radius: 2px;
+}
+
+@media (max-width: 800px) {
+  .car-list {
+    flex-direction: column;
+    align-items: center;
+  }
+  .car-card {
+    width: 90%;
+  }
+}
